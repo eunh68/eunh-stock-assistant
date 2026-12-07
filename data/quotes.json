@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T14:32:39+09:00",
+  "updatedAt": "2026-12-08T02:29:04+09:00",
   "stocks": [
     {
       "name": "삼성전자",
       "code": "005930",
       "account": "위탁",
       "type": "stock",
-      "price": 185500,
-      "diff": -3300,
-      "rate": -1.75,
+      "price": 186100,
+      "diff": -2700,
+      "rate": -1.43,
       "direction": "down",
       "sellAlert": false
     },
@@ -27,9 +27,9 @@
       "code": "229200",
       "account": "위탁",
       "type": "etf",
-      "price": 11485,
-      "diff": -120,
-      "rate": -1.03,
+      "price": 11430,
+      "diff": -175,
+      "rate": -1.51,
       "direction": "down"
     },
     {
@@ -37,9 +37,9 @@
       "code": "0080G0",
       "account": "위탁",
       "type": "etf",
-      "price": 7190,
-      "diff": -80,
-      "rate": -1.1,
+      "price": 7185,
+      "diff": -85,
+      "rate": -1.17,
       "direction": "down"
     },
     {
@@ -47,9 +47,9 @@
       "code": "005380",
       "account": "위탁",
       "type": "stock",
-      "price": 266500,
-      "diff": -3000,
-      "rate": -1.11,
+      "price": 268000,
+      "diff": -1500,
+      "rate": -0.56,
       "direction": "down",
       "sellAlert": false
     },
@@ -58,9 +58,9 @@
       "code": "008770",
       "account": "위탁",
       "type": "stock",
-      "price": 35500,
-      "diff": 100,
-      "rate": 0.28,
+      "price": 35800,
+      "diff": 400,
+      "rate": 1.13,
       "direction": "up",
       "sellAlert": false
     },
@@ -69,9 +69,9 @@
       "code": "329200",
       "account": "위탁",
       "type": "etf",
-      "price": 3627,
-      "diff": 37,
-      "rate": 1.03,
+      "price": 3630,
+      "diff": 40,
+      "rate": 1.11,
       "direction": "up"
     },
     {
@@ -79,9 +79,9 @@
       "code": "0148J0",
       "account": "위탁",
       "type": "etf",
-      "price": 9020,
-      "diff": 95,
-      "rate": 1.06,
+      "price": 9010,
+      "diff": 85,
+      "rate": 0.95,
       "direction": "up"
     },
     {
@@ -89,9 +89,9 @@
       "code": "273130",
       "account": "ISA",
       "type": "etf",
-      "price": 113585,
-      "diff": 150,
-      "rate": 0.13,
+      "price": 113630,
+      "diff": 195,
+      "rate": 0.17,
       "direction": "up"
     },
     {
@@ -99,9 +99,9 @@
       "code": "402970",
       "account": "ISA",
       "type": "etf",
-      "price": 15055,
-      "diff": -45,
-      "rate": -0.3,
+      "price": 15095,
+      "diff": -5,
+      "rate": -0.03,
       "direction": "down"
     },
     {
