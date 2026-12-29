@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-28T21:57:42+09:00",
+  "updatedAt": "2026-12-29T14:27:21+09:00",
   "stocks": [
     {
       "name": "삼성전자",
       "code": "005930",
       "account": "위탁",
       "type": "stock",
-      "price": 179100,
-      "diff": -4600,
-      "rate": -2.5,
-      "direction": "down",
+      "price": 180500,
+      "diff": 1800,
+      "rate": 1.01,
+      "direction": "up",
       "sellAlert": false
     },
     {
@@ -17,19 +17,19 @@
       "code": "069500",
       "account": "위탁",
       "type": "etf",
-      "price": 79630,
-      "diff": -1865,
-      "rate": -2.29,
-      "direction": "down"
+      "price": 80950,
+      "diff": 2245,
+      "rate": 2.85,
+      "direction": "up"
     },
     {
       "name": "KODEX 코스닥150",
       "code": "229200",
       "account": "위탁",
       "type": "etf",
-      "price": 11770,
-      "diff": 80,
-      "rate": 0.68,
+      "price": 12200,
+      "diff": 440,
+      "rate": 3.74,
       "direction": "up"
     },
     {
@@ -37,20 +37,20 @@
       "code": "0080G0",
       "account": "위탁",
       "type": "etf",
-      "price": 7350,
-      "diff": -135,
-      "rate": -1.8,
-      "direction": "down"
+      "price": 7925,
+      "diff": 575,
+      "rate": 7.82,
+      "direction": "up"
     },
     {
       "name": "현대차",
       "code": "005380",
       "account": "위탁",
       "type": "stock",
-      "price": 307500,
-      "diff": -19000,
-      "rate": -5.82,
-      "direction": "down",
+      "price": 317000,
+      "diff": 6000,
+      "rate": 1.93,
+      "direction": "up",
       "sellAlert": false
     },
     {
@@ -58,10 +58,10 @@
       "code": "008770",
       "account": "위탁",
       "type": "stock",
-      "price": 35250,
-      "diff": -850,
-      "rate": -2.35,
-      "direction": "down",
+      "price": 35700,
+      "diff": 450,
+      "rate": 1.28,
+      "direction": "up",
       "sellAlert": false
     },
     {
@@ -69,9 +69,9 @@
       "code": "329200",
       "account": "위탁",
       "type": "etf",
-      "price": 3760,
-      "diff": 20,
-      "rate": 0.53,
+      "price": 3775,
+      "diff": 45,
+      "rate": 1.21,
       "direction": "up"
     },
     {
@@ -79,9 +79,9 @@
       "code": "0148J0",
       "account": "위탁",
       "type": "etf",
-      "price": 9935,
-      "diff": 115,
-      "rate": 1.17,
+      "price": 10080,
+      "diff": 160,
+      "rate": 1.61,
       "direction": "up"
     },
     {
@@ -89,30 +89,30 @@
       "code": "273130",
       "account": "ISA",
       "type": "etf",
-      "price": 111705,
-      "diff": 15,
-      "rate": 0.01,
-      "direction": "up"
+      "price": 111335,
+      "diff": -370,
+      "rate": -0.33,
+      "direction": "down"
     },
     {
       "name": "ACE 미국배당다우존스",
       "code": "402970",
       "account": "ISA",
       "type": "etf",
-      "price": 15040,
-      "diff": 115,
-      "rate": 0.77,
-      "direction": "up"
+      "price": 15000,
+      "diff": -40,
+      "rate": -0.27,
+      "direction": "down"
     },
     {
       "name": "KODEX 200",
       "code": "069500",
       "account": "연금저축",
       "type": "etf",
-      "price": 79630,
-      "diff": -1865,
-      "rate": -2.29,
-      "direction": "down"
+      "price": 80950,
+      "diff": 2245,
+      "rate": 2.85,
+      "direction": "up"
     }
   ]
 }
